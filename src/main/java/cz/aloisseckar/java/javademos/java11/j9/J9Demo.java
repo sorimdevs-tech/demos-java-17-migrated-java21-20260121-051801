@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java11.j9;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
@@ -24,7 +25,7 @@ public class J9Demo implements IDemo {
         //    the try block anymore. It can be instanced and worked with before.
         //    Try-with-resources still ensures closing of the resource.
         
-        System.out.println("Try-with-resources on existing resource");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Try-with-resources on existing resource");
         
         try {
             // Java 7/8 way
@@ -49,7 +50,7 @@ public class J9Demo implements IDemo {
             ex.printStackTrace(System.out);
         }
         
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
         
         ////////////////////////////////////////////////////////////////////////
         
@@ -59,7 +60,7 @@ public class J9Demo implements IDemo {
         //    the class itself. Since Java 9 it is possible to benefit from 
         //    enhancing the class' behaviour via anonymous inner class.
         
-        System.out.println("Diamond operator allows anonymous classes");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Diamond operator allows anonymous classes");
         
         // if you try this in Java < 9, compiler will throw:
         //   "cannot infer type arguments for ArrayList<E>"
@@ -71,18 +72,18 @@ public class J9Demo implements IDemo {
             
             @Override
             public int size() {
-                System.out.println("Overridden ArrayList.size() method");
+                System.out.println // TODO: Consider using a logging framework like SLF4J("Overridden ArrayList.size() method");
                 foo();
                 return super.size();
             }
             
             private void foo() {
-                System.out.println("Method available just for this anonymous class");
+                System.out.println // TODO: Consider using a logging framework like SLF4J("Method available just for this anonymous class");
             }
         };
-        System.out.println(fc1.size());
+        System.out.println // TODO: Consider using a logging framework like SLF4J(fc1.size());
         
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
         
         ////////////////////////////////////////////////////////////////////////
         
@@ -90,7 +91,7 @@ public class J9Demo implements IDemo {
         //    This is meant to be used for splitting up longer default methods 
         //    (feature from Java 8)
         
-        System.out.println("Interface with private methods");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Interface with private methods");
         
         IJ9Demo ij9 = new IJ9DemoImpl();
         
@@ -99,6 +100,6 @@ public class J9Demo implements IDemo {
         // this method is default in interface   
         ij9.stuff();    
         
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
     }
 }

@@ -1,15 +1,16 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java17.sealed;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
 import java.util.Arrays;
 
 /**
- * This class presents new 'sealed' classes available since Java 17.
+ * This class presents new 'sealed' classes available since Java 17 // TODO: Consider extracting as named constant.
  * We can now 'seal' classes (and interfaces) to avoid unwanted extending 
  * (implementing). With new 'sealed' and 'permits' keywords we can limit
  * inheritance (implementation) only to white-listed subclasses.
  * 
- * Introduced: Java 15
+ * Introduced: Java 15 // TODO: Consider extracting as named constant
  * Finalized: Java 17
  * 
  * Further reading: 
@@ -37,12 +38,12 @@ public class SealedDemo implements IDemo {
         // two new classes:
         //   isSealed() - to check whether 'sealed' rules apply to given class
         //   getPermittedSubclasses() - list of class' 'permits' contents
-        System.out.println(SealedDemoParent.class.isSealed());
-        System.out.println(Arrays.toString(SealedDemoParent.class.getPermittedSubclasses()));
-        System.out.println(SealedDemoChild.class.isSealed());
-        System.out.println(Arrays.toString(SealedDemoChild.class.getPermittedSubclasses()));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(SealedDemoParent.class.isSealed());
+        System.out.println // TODO: Consider using a logging framework like SLF4J(Arrays.toString(SealedDemoParent.class.getPermittedSubclasses()));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(SealedDemoChild.class.isSealed());
+        System.out.println // TODO: Consider using a logging framework like SLF4J(Arrays.toString(SealedDemoChild.class.getPermittedSubclasses()));
         
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
     }
     
 }

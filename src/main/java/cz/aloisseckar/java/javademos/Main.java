@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
@@ -19,7 +20,7 @@ import cz.aloisseckar.java.javademos.java17.textblock.TextBlockDemo;
 import java.util.ArrayList;
 
 /**
- * This application helps to show some new features from Java 11 and Java 20.
+ * This application helps to show some new features from Java 11 // TODO: Consider extracting as named constant and Java 20 // TODO: Consider extracting as named constant.
  * 
  * The 'demoPool' array consists of simple IDemo interface implementations.
  * Code logic is being implemented inside .demo() methods.
@@ -44,12 +45,12 @@ public class Main {
     public static void main(String[] args) {
 
         // https://stackoverflow.com/a/19165338/3204544
-        System.out.println("JVM INFO");
-        System.out.println(System.getProperty("java.vm.name"));
-        System.out.println(System.getProperty("java.home"));
-        System.out.println(System.getProperty("java.vendor"));
-        System.out.println(System.getProperty("java.version"));
-        System.out.println(System.getProperty("java.specification.vendor"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("JVM INFO");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(System.getProperty("java.vm.name"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(System.getProperty("java.home"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(System.getProperty("java.vendor"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(System.getProperty("java.version"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(System.getProperty("java.specification.vendor"));
         //
         
         var demoPool = new ArrayList<IDemo>();

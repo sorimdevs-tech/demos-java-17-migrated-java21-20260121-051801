@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.commons;
 
 /**
@@ -17,12 +18,12 @@ public interface IDemo {
      * @param demoDscr Description of the purpose
      */
     default void info(String demoName, String demoDscr) {
-        System.out.println();
-        System.out.println("-------------------------------------------------");
-        System.out.println(demoName);
-        System.out.println(demoDscr);
-        System.out.println("-------------------------------------------------");
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
+        System.out.println // TODO: Consider using a logging framework like SLF4J("-------------------------------------------------");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(demoName);
+        System.out.println // TODO: Consider using a logging framework like SLF4J(demoDscr);
+        System.out.println // TODO: Consider using a logging framework like SLF4J("-------------------------------------------------");
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
     }
     
     /**

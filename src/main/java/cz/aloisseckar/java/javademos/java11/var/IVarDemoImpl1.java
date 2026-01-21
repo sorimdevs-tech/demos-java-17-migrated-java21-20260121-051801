@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java11.var;
 
 /**
@@ -12,7 +13,7 @@ public class IVarDemoImpl1 implements IVarDemo {
 
     @Override
     public void foo() {
-        System.out.println("Hello from IVarDemoImpl1");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Hello from IVarDemoImpl1");
     }
     
 }

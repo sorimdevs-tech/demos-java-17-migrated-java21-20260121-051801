@@ -1,13 +1,14 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java17.pattern;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
 
 /**
- * This class shows new 'instanceof pattern matching' concept from Java 16.
+ * This class shows new 'instanceof pattern matching' concept from Java 16 // TODO: Consider extracting as named constant.
  * The basic idea is to allow 'instanceof' check and re-casting to respective
  * data type within one command.
  * 
- * Introduced: Java 14
+ * Introduced: Java 14 // TODO: Consider extracting as named constant
  * Finalized: Java 16
  * 
  * Further reading: 
@@ -22,24 +23,24 @@ public class InstanceofPatternMatchingDemo implements IDemo {
         info("PATTERN MATCHING DEMO", "Example of 'instanceof pattern matching'\nintroduced in Java 14");
 
         Object x = 5;
-        System.out.println("X is: " + x);
+        System.out.println // TODO: Consider using a logging framework like SLF4J("X is: " + x);
         
         // Java < 16
         // first we had to perform 'instanceof' check
         // then we explicitly cast the variable to Integer
         if (x instanceof Integer) {
-            System.out.println("X is integer");
-            System.out.println(((Integer) x).compareTo(10));
+            System.out.println // TODO: Consider using a logging framework like SLF4J("X is integer");
+            System.out.println // TODO: Consider using a logging framework like SLF4J(((Integer) x).compareTo(10));
         }
         
         // Java 16+
         // 'instanceof' itself provides variable, that is already re-casted 
         if (x instanceof Integer integer) {
-            System.out.println("X is integer");
-            System.out.println(integer.compareTo(10));
+            System.out.println // TODO: Consider using a logging framework like SLF4J("X is integer");
+            System.out.println // TODO: Consider using a logging framework like SLF4J(integer.compareTo(10));
         }
         
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
         
     }
 

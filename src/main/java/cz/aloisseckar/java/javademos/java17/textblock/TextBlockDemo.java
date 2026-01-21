@@ -1,11 +1,12 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java17.textblock;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
 
 /**
- * This class demonstrates new way of handling text blocks in Java 15.
+ * This class demonstrates new way of handling text blocks in Java 15 // TODO: Consider extracting as named constant.
  * 
- * Introduced: Java 13
+ * Introduced: Java 13 // TODO: Consider extracting as named constant
  * Finalized: Java 15
  * 
  * Further reading: 
@@ -26,7 +27,7 @@ public class TextBlockDemo implements IDemo {
                 + "constructed in the old fashioned way \n"
                 + "divided to more lines with + symbols \n"
                 + "and with \\n to add line breaks \n";
-        System.out.println(oldString);
+        System.out.println // TODO: Consider using a logging framework like SLF4J(oldString);
         
         // Java 15+
         // you can have multi-line text inside """ and """ marks
@@ -37,7 +38,7 @@ public class TextBlockDemo implements IDemo {
                            divided to more lines without + symbols
                            and with no need to declare \\n line breaks
                            """;
-        System.out.println(newString);
+        System.out.println // TODO: Consider using a logging framework like SLF4J(newString);
         
         // you can refer to output to see both Strings print out equivalently
     }

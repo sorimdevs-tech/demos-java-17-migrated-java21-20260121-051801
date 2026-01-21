@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java11.http;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;

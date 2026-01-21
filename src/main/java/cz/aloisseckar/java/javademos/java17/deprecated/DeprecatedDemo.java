@@ -1,10 +1,11 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java17.deprecated;
 
 import cz.aloisseckar.java.javademos.commons.IDemo;
 import java.applet.Applet;
 
 /**
- * This class just showing some examples of deprecated APIs from Java 17 Platform.
+ * This class just showing some examples of deprecated APIs from Java 17 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant Platform.
  * 
  * Introduced: Java 17
  * 
@@ -22,15 +23,15 @@ public class DeprecatedDemo implements IDemo {
     public void demo() {
         info("DEPRECATED DEMO", "What is deprecated in Java 17");
         
-        System.out.println("There is nothing to display in this demo");
-        System.out.println("Go and check DeprecatedDemo.java class");
-        System.out.println("to see what is not meant to be used anymore");
-        System.out.println();
+        System.out.println // TODO: Consider using a logging framework like SLF4J("There is nothing to display in this demo");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Go and check DeprecatedDemo.java class");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("to see what is not meant to be used anymore");
+        System.out.println // TODO: Consider using a logging framework like SLF4J();
         
         
         // natural primitive-wrapping classes' constructors 
         // @Deprecated(since="9", forRemoval = true)
-        var i = new Integer("5");
+        var i = Integer.valueOf( // Migration: Deprecated Integer constructor - Source: Java 17 → Target: Java 21"5");
         // use static factory method instead
         var j = Integer.valueOf("5");
         

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java11.j9;
 
 /**
@@ -13,14 +14,14 @@ public class J9DemoAutoCloseable implements AutoCloseable {
      * Method that we would like to call before working with the resource.
      */
     public void init() {
-        System.out.println("Initializing internal state");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Initializing internal state");
     }
     
     /**
      * Here would be the actual load of work.
      */
     public void doStuff() {
-        System.out.println("Doing stuff with the resource");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Doing stuff with the resource");
     }
 
     /**
@@ -28,7 +29,7 @@ public class J9DemoAutoCloseable implements AutoCloseable {
      */
     @Override
     public void close() {
-        System.out.println("Performing operations required to close the resource");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Performing operations required to close the resource");
     }
     
 }

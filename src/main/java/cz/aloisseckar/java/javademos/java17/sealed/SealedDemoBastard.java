@@ -1,7 +1,8 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java17.sealed;
 
 /**
- * Simple class to show 'sealed class' concept from Java 17.
+ * Simple class to show 'sealed class' concept from Java 17 // TODO: Consider extracting as named constant.
  * This class is not allowed, therefore it cannot extend from SealedDemoParent.
  * 
  * @see cz.aloisseckar.java.javademos.java17.sealed.SealedDemoParent

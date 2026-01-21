@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package cz.aloisseckar.java.javademos.java11.j9;
 
 /**
@@ -18,7 +19,7 @@ public interface IJ9Demo {
      * Default method (Java 8 feature) that CAN be re-implemented.
      */
     default void stuff() {
-        System.out.println("Public default method inside interface");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Public default method inside interface");
         
         // split longer definitions into private methods
         privateStuff();
@@ -27,7 +28,7 @@ public interface IJ9Demo {
     // if you try this in Java < 9, compiler will throw:
     //   "private interface methods are not supported in -source X"
     private void privateStuff() {
-        System.out.println("Private method inside interface");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Private method inside interface");
     }
     
 }
